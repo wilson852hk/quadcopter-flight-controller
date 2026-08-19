@@ -1,0 +1,12 @@
+# Build artifacts
+Debug/
+*.o
+*.elf
+*.map
+*.list
+*.su
+*.d
+
+# macOS
+.DS_Store
+__MACOSX/
