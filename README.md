@@ -1,7 +1,6 @@
 # Quadcopter Flight Controller
 
-Bare-metal flight controller firmware for a quadcopter drone, developed as the
-**ELEC 3300** embedded systems course project at HKUST (team of 2).
+Bare-metal flight controller firmware for a quadcopter drone
 
 The controller stabilizes the drone in flight by fusing inertial sensor data and
 driving four brushless motors through cascaded PID loops.
@@ -21,7 +20,7 @@ driving four brushless motors through cascaded PID loops.
 - Display: 240×320 LCD (FSMC interface)
 - Actuators: 4× brushless motors (PWM)
 
-## Where the interesting code lives
+## Code
 
 - [`Core/Src/main.c`](Core/Src/main.c) — Kalman filter, PID control, motor mixing, command handling
 - [`Core/Src/lcd.c`](Core/Src/lcd.c) — LCD drawing primitives
